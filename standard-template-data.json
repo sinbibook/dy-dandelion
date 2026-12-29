@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.14.0",
-    "generatedAt": "2026-12-29T09:29:37.228440193Z",
+    "version": "1.15.0",
+    "generatedAt": "2026-12-29T09:32:20.444139593Z",
     "templateType": "trip_f",
     "propertyId": "428f979e-2490-442f-9f08-97d4f234900c",
     "homepageId": "9d11090e-6f52-4fab-8944-341e07ac5d21"
@@ -2660,8 +2660,8 @@
               "category": "roomtype_interior"
             },
             {
-              "id": "01a2c119-8077-7c66-b463-37f80f67eaa6",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536003325-cvxfiz0dvn.jpg",
+              "id": "01a2c119-80be-70b8-9622-b44297f620de",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536003395-1c5kkwh9mv.jpg",
               "sortOrder": 8,
               "description": "",
               "isSelected": true,
@@ -2669,8 +2669,8 @@
               "category": "roomtype_exterior"
             },
             {
-              "id": "01a2c119-80be-70b8-9622-b44297f620de",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536003395-1c5kkwh9mv.jpg",
+              "id": "01a2c124-b274-7b73-95ad-e0d6fb3fad7e",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536737036-goyv6k5eo8.jpg",
               "sortOrder": 9,
               "description": "",
               "isSelected": true,
@@ -2687,8 +2687,8 @@
               "category": "roomtype_exterior"
             },
             {
-              "id": "01a2c119-81ef-7819-ae60-187d4e5a438a",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536003321-lcw2b5cbai.jpg",
+              "id": "01a2c124-b25b-7fe9-9803-286662f07cd1",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/roomtype_exterior/1798536737037-7dkodx9xlb.jpg",
               "sortOrder": 11,
               "description": "",
               "isSelected": true,
