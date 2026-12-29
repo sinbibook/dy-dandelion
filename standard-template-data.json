@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.15.0",
-    "generatedAt": "2026-12-29T09:32:20.444139593Z",
+    "version": "1.16.0",
+    "generatedAt": "2026-12-29T09:34:21.604386957Z",
     "templateType": "trip_f",
     "propertyId": "428f979e-2490-442f-9f08-97d4f234900c",
     "homepageId": "9d11090e-6f52-4fab-8944-341e07ac5d21"
@@ -1495,8 +1495,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "f4abd1bc-762c-4d4a-90f9-bd3461d41591",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/index_gallery/1788936546689-phsuez2cqr.jpg",
+                    "id": "01a2c126-8d90-7aa8-a3df-3b3d27e593fa",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9d11090e-6f52-4fab-8944-341e07ac5d21/index_gallery/1798536858591-jlccjzy3on.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
